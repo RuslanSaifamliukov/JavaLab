@@ -10,3 +10,4 @@ public class timus_1409 {
         System.out.println((larry - 1) + " " + (harry - 1));
     }
 }
+git push --force-with-lease
